@@ -54,10 +54,18 @@
       "name": "HONOR Connect",
       "color": 1,
       "files": [
-        "ic_launcher_collaboration.png",
-        "ic_homepage_super_device.png",
         "ic_settings_device.png",
         "ic_super_device.png"
+      ],
+      "extraPaths": [
+      ]
+    },
+    "ic_launcher_collaboration.png": {
+      "name": "HONOR Connect",
+      "color": 1,
+      "files": [
+        "ic_launcher_collaboration.png",
+        "ic_homepage_super_device.png"
       ],
       "extraPaths": [
         "com.huawei.controlcenter/res/drawable/"
