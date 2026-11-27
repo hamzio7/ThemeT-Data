@@ -15,6 +15,17 @@
       ],
       "extraPaths": []
     },
+    "com_android_thememanager.png": {
+      "name": "Wi-Fi",
+      "color": 1,
+      "files": [
+        "wallpaper_settings.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.wallpapereditor/res/drawable/",
+        "com.hihonor.wallpapereditor/res/drawable-night/"
+      ]
+    },
     "ic_bluetooth.png": {
       "name": "Bluetooth",
       "color": 1,
@@ -112,6 +123,7 @@
       "files": [
         "ic_about_digital_balance.png",
         "ic_app_timer.png",
+        "ic_settings_modes.png",
         "ic_google_wellbeing.png",
         "ic_settings_digital_balance.png",
         "ic_settings_digitaled_balance.png"
@@ -263,6 +275,7 @@
       "name": "Security & privacy",
       "color": 4,
       "files": [
+        "guard_family_filled.png",
         "ic_settings_privacy.png",
         "ic_privacy_protection.png",
         "ic_privacy_settings.png"
