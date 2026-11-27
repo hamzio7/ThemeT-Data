@@ -1,0 +1,411 @@
+{
+  "commonPaths": [
+    "com.android.settings/res/drawable/",
+    "com.android.settings/res/drawable-night/",
+    "com.android.settings/res/drawable-xxhdpi/",
+    "com.android.settings/res/drawable-night-xxhdpi/"
+  ],
+  "items": {
+    "ic_settings_wifi.png": {
+      "name": "Wi-Fi",
+      "color": 1,
+      "files": [
+        "ic_wifi_settings.png",
+        "ic_settings_wifi.png"
+      ],
+      "extraPaths": []
+    },
+    "com_android_thememanager.png": {
+      "name": "Home % Styles",
+      "color": 1,
+      "files": [
+        "wallpaper_settings.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.wallpapereditor/res/drawable/",
+        "com.hihonor.wallpapereditor/res/drawable-night/"
+      ]
+    },
+    "ic_hw_bluetooth_settings.png": {
+      "name": "Bluetooth",
+      "color": 1,
+      "files": [
+        "ic_hw_bluetooth_settings_restrictied.png",
+        "ic_hw_bluetooth_settings.png",
+        "ic_bluetooth_settings.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_settings_network.png": {
+      "name": "Mobile network",
+      "color": 2,
+      "files": [
+        "ic_settings_network.png",
+        "ic_settings_data_usage.png",
+        "ic_mobile_network_settings.png",
+        "ic_settings_dualsim.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.android.dsdscardmanager/res/drawable/"
+      ]
+    },
+    "ic_settings_device.png": {
+      "name": "HONOR Connect",
+      "color": 1,
+      "files": [
+        "ic_launcher_collaboration.png",
+        "ic_homepage_super_device.png",
+        "ic_settings_device.png",
+        "ic_super_device.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.controlcenter/res/drawable/"
+      ]
+    },
+    "ic_vpn.png": {
+      "name": "VPN",
+      "color": 3,
+      "files": [
+        "vpn_settings2.png",
+        "vpn_settings.png",
+        "ic_vpn_settings.png",
+        "ic_device_connection.png",
+        "ic_portable_wlan_hotspot_settings.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_eye_comfort.png": {
+      "name": "HONOR Eye Comfort Display",
+      "color": 2,
+      "files": [
+        "ic_settings_oasis_eye_care.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_ai.png": {
+      "name": "HONOR AI",
+      "color": 1,
+      "files": [
+        "ic_ai.webp",
+        "ic_ai_new.webp",
+        "ic_ai_new.png",
+        "ic_launcher_round.png",
+        "smart_ai_new.png",
+        "smart_ai_new.webp",
+        "setting_honor.webp",
+        "ic_launcher_round.webp"
+      ],
+      "extraPaths": [
+        "com.hihonor.vassistant/res/drawable/",
+        "com.hihonor.hiassistantoversea/res/drawable-xxhdpi/",
+        "com.hihonor.hiassistant/res/drawable-xxhdpi/",
+        "com.hihonor.assistant/res/drawable-xxhdpi/",
+        "com.hihonor.assistant/res/drawable-night-xxhdpi/",
+        "com.hihonor.assistant/res/drawable/",
+        "com.hihonor.assistant/res/drawable-night/",
+        "com.hihonor.aipluginengine/res/drawable-night/",
+        "com.hihonor.aipluginengine/res/drawable/"
+      ]
+    },
+    "ic_fold.png": {
+      "name": "Foldable Device",
+      "color": 2,
+      "files": [
+        "ic_foldablescreen.png",
+        "ic_super_device_fold_phone.png",
+        "ic_super_device_outside_fold_phone.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_about_digital_balance.png": {
+      "name": "Digital Wellbeing",
+      "color": 2,
+      "files": [
+        "ic_about_digital_balance.png",
+        "ic_app_timer.png",
+        "ic_settings_modes.png",
+        "ic_google_wellbeing.png",
+        "ic_settings_digital_balance.png",
+        "ic_settings_digitaled_balance.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.parentcontrol/res/drawable/",
+        "com.hihonor.parentcontrol/res/drawable-night/",
+        "com.hihonor.parentcontrol/res/drawable-xxhdpi/",
+        "com.hihonor.parentcontrol/res/drawable-night-xxhdpi/"
+      ]
+    },
+    "ic_settings_battery.png": {
+      "name": "Battery",
+      "color": 2,
+      "files": [
+        "ic_settings_battery.png",
+        "ic_battery_settings.png",
+        "ic_settings_battery_manager.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.systemmanager/res/drawable/",
+        "com.hihonor.systemmanager/res/drawable-night/",
+        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
+        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+      ]
+    },
+    "ic_homepage_home_unlock.png": {
+      "name": "Home screen & style",
+      "color": 2,
+      "files": [
+        "ic_homepage_home_unlock.png",
+        "ic_miui_home_settings.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_settings_about.png": {
+      "name": "About phone",
+      "color": 6,
+      "files": [
+        "ic_about_settings.png",
+        "ic_settings_about.png",
+        "ic_my_device.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_settings_accessibility.png": {
+      "name": "Accessibility features",
+      "color": 3,
+      "files": [
+        "ic_settings_accessibility.png",
+        "ic_special_features.png",
+        "ic_miui_lab_settings.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_settings_accounts.png": {
+      "name": "Users & accounts",
+      "color": 5,
+      "files": [
+        "ic_account_list.png",
+        "ic_settings_accounts.png",
+        "ic_account_settings.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_settings_applications.png": {
+      "name": "Apps",
+      "color": 3,
+      "files": [
+        "ic_system_app_settings.png",
+        "ic_settings_applications.png",
+        "ic_system_app_settings_new.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_settings_biometric_unlock.png": {
+      "name": "Biometrics & passwords",
+      "color": 4,
+      "files": [
+        "ic_settings_biometric_unlock.png",
+        "ic_security_settings_settings.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_settings_display.png": {
+      "name": "Display & brightness",
+      "color": 2,
+      "files": [
+        "ic_settings_display.png",
+        "ic_display_settings.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_settings_google.png": {
+      "name": "Google",
+      "color": 1,
+      "files": [
+        "ic_settings_google.png",
+        "ic_google_settings.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_settings_location.png": {
+      "name": "Location",
+      "color": 4,
+      "files": [
+        "ic_settings_location.png",
+        "ic_preference_location.png",
+        "ic_location_info_settings.png",
+        "ic_privacy_location.png",
+        "ic_location_settings.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_settings_notification.png": {
+      "name": "Notifications & status bar",
+      "color": 3,
+      "files": [
+        "ic_settings_notification.png",
+        "ic_notification_center.png",
+        "ic_settings_notifications.png",
+        "ic_status_bar_settings.png",
+        "colorful_led_icon.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.systemmanager/res/drawable/",
+        "com.hihonor.systemmanager/res/drawable-night/",
+        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
+        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+      ]
+    },
+    "ic_system_update.png": {
+      "name": "System & updates",
+      "color": 1,
+      "files": [
+        "ic_settings_phone_updates.png",
+        "ic_settings_system_update.png",
+        "ic_settings_system_update_new.png",
+        "ic_system_update.png",
+        "ic_system_apps_updater.png",
+        "ic_sync_settings.png",
+        "ic_updater_settings.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.android.hwouc/res/drawable/"
+      ]
+    },
+    "ic_settings_system_update.png": {
+      "name": "System & updates",
+      "color": 1,
+      "files": [
+        "ic_settings_phone_updates.png",
+        "ic_settings_system_update.png",
+        "ic_settings_system_update_new.png",
+        "ic_system_update.png",
+        "ic_system_apps_updater.png",
+        "ic_sync_settings.png",
+        "ic_updater_settings.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.android.hwouc/res/drawable/"
+      ]
+    },
+    "ic_settings_privacy.png": {
+      "name": "Security & privacy",
+      "color": 4,
+      "files": [
+        "guard_family_filled.png",
+        "ic_settings_privacy.png",
+        "ic_privacy_protection.png",
+        "ic_privacy_settings.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.systemmanager/res/drawable/",
+        "com.hihonor.systemmanager/res/drawable-night/",
+        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
+        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+      ]
+    },
+    "ic_settings_security.png": {
+      "name": "Security",
+      "color": 4,
+      "files": [
+        "ic_settings_security.png",
+        "ic_app_lock.png",
+        "ic_security_status.png",
+        "ic_unlock_set_settings.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.systemmanager/res/drawable/",
+        "com.hihonor.systemmanager/res/drawable-night/",
+        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
+        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+      ]
+    },
+    "ic_settings_sound.png": {
+      "name": "Sounds & vibration",
+      "color": 1,
+      "files": [
+        "ic_sound_settings.png",
+        "ic_settings_sound.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.systemmanager/res/drawable/",
+        "com.hihonor.systemmanager/res/drawable-night/",
+        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
+        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+      ]
+    },
+    "ic_settings_storage.png": {
+      "name": "Storage",
+      "color": 1,
+      "files": [
+        "ic_settings_storage.png",
+        "ic_settings_storage_hw.png",
+        "ic_storage_settings.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.systemmanager/res/drawable/",
+        "com.hihonor.systemmanager/res/drawable-night/",
+        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
+        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+      ]
+    },
+    "ic_privacy_protection.png": {
+      "name": "Safety & emergency",
+      "color": 4,
+      "files": [
+        "ic_settings_safety_emergency.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.systemmanager/res/drawable/",
+        "com.hihonor.systemmanager/res/drawable-night/",
+        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
+        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+      ]
+    },
+    "ic_more_applications_settings.png": {
+      "name": "More settings",
+      "color": 3,
+      "files": [
+        "ic_more_applications_settings.png",
+        "ic_other_advanced_settings.png",
+        "ic_wifi_more_settings.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_wallet.png": {
+      "name": "Honor Wallet",
+      "color": 1,
+      "files": [
+        "honor_wallet_shape_app_logo.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.wallet/res/drawable"
+      ]
+    },
+    "ic_assistant.png": {
+      "name": "Assistant",
+      "color": 3,
+      "files": [
+        "ic_smartassistant.png",
+        "ic_launcher_round.png",
+        "setting_honor.webp",
+        "ic_launcher_round.webp",
+        "ic_smartassistant_honor.png",
+        "ic_yoyo_widget.webp",
+        "ic_smartassistant_honor.webp",
+        "xiaoai.png",
+        "ai_button_icon.png"
+      ],
+      "extraPaths": [
+        "com.hihonor.vassistant/res/drawable/",
+        "com.hihonor.hiassistantoversea/res/drawable-xxhdpi/",
+        "com.hihonor.hiassistant/res/drawable-xxhdpi/",
+        "com.hihonor.assistant/res/drawable-xxhdpi/",
+        "com.hihonor.assistant/res/drawable-night-xxhdpi/",
+        "com.hihonor.assistant/res/drawable/",
+        "com.hihonor.assistant/res/drawable-night/",
+        "com.hihonor.aipluginengine/res/drawable-night/",
+        "com.hihonor.aipluginengine/res/drawable/"
+      ]
+    }
+  }
+}
