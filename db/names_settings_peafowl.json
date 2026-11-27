@@ -22,8 +22,8 @@
         "wallpaper_settings.png"
       ],
       "extraPaths": [
-        "com.hihonor.wallpapereditor/res/drawable/",
-        "com.hihonor.wallpapereditor/res/drawable-night/"
+        "com.huawei.wallpapereditor/res/drawable/",
+        "com.huawei.wallpapereditor/res/drawable-night/"
       ]
     },
     "ic_hw_bluetooth_settings.png": {
@@ -46,7 +46,7 @@
         "ic_settings_dualsim.png"
       ],
       "extraPaths": [
-        "com.hihonor.android.dsdscardmanager/res/drawable/"
+        "com.huawei.android.dsdscardmanager/res/drawable/"
       ]
     },
     "ic_settings_device.png": {
@@ -59,7 +59,7 @@
         "ic_super_device.png"
       ],
       "extraPaths": [
-        "com.hihonor.controlcenter/res/drawable/"
+        "com.huawei.controlcenter/res/drawable/"
       ]
     },
     "ic_vpn.png": {
@@ -96,16 +96,16 @@
         "ic_launcher_round.webp"
       ],
       "extraPaths": [
-        "com.hihonor.vassistant/res/drawable/",
-        "com.hihonor.assistant/res/drawable-hdpi/",
-        "com.hihonor.hiassistantoversea/res/drawable-xxhdpi/",
-        "com.hihonor.hiassistant/res/drawable-xxhdpi/",
-        "com.hihonor.assistant/res/drawable-xxhdpi/",
-        "com.hihonor.assistant/res/drawable-night-xxhdpi/",
-        "com.hihonor.assistant/res/drawable/",
-        "com.hihonor.assistant/res/drawable-night/",
-        "com.hihonor.aipluginengine/res/drawable-night/",
-        "com.hihonor.aipluginengine/res/drawable/"
+        "com.huawei.vassistant/res/drawable/",
+        "com.huawei.assistant/res/drawable-hdpi/",
+        "com.huawei.hiassistantoversea/res/drawable-xxhdpi/",
+        "com.huawei.hiassistant/res/drawable-xxhdpi/",
+        "com.huawei.assistant/res/drawable-xxhdpi/",
+        "com.huawei.assistant/res/drawable-night-xxhdpi/",
+        "com.huawei.assistant/res/drawable/",
+        "com.huawei.assistant/res/drawable-night/",
+        "com.huawei.aipluginengine/res/drawable-night/",
+        "com.huawei.aipluginengine/res/drawable/"
       ]
     },
     "ic_fold.png": {
@@ -130,10 +130,10 @@
         "ic_settings_digitaled_balance.png"
       ],
       "extraPaths": [
-        "com.hihonor.parentcontrol/res/drawable/",
-        "com.hihonor.parentcontrol/res/drawable-night/",
-        "com.hihonor.parentcontrol/res/drawable-xxhdpi/",
-        "com.hihonor.parentcontrol/res/drawable-night-xxhdpi/"
+        "com.huawei.parentcontrol/res/drawable/",
+        "com.huawei.parentcontrol/res/drawable-night/",
+        "com.huawei.parentcontrol/res/drawable-xxhdpi/",
+        "com.huawei.parentcontrol/res/drawable-night-xxhdpi/"
       ]
     },
     "ic_settings_battery.png": {
@@ -145,10 +145,10 @@
         "ic_settings_battery_manager.png"
       ],
       "extraPaths": [
-        "com.hihonor.systemmanager/res/drawable/",
-        "com.hihonor.systemmanager/res/drawable-night/",
-        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
-        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+        "com.huawei.systemmanager/res/drawable/",
+        "com.huawei.systemmanager/res/drawable-night/",
+        "com.huawei.systemmanager/res/drawable-night-xxhdpi/",
+        "com.huawei.systemmanager/res/drawable-xxhdpi/"
       ]
     },
     "ic_homepage_home_unlock.png": {
@@ -251,10 +251,10 @@
         "colorful_led_icon.png"
       ],
       "extraPaths": [
-        "com.hihonor.systemmanager/res/drawable/",
-        "com.hihonor.systemmanager/res/drawable-night/",
-        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
-        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+        "com.huawei.systemmanager/res/drawable/",
+        "com.huawei.systemmanager/res/drawable-night/",
+        "com.huawei.systemmanager/res/drawable-night-xxhdpi/",
+        "com.huawei.systemmanager/res/drawable-xxhdpi/"
       ]
     },
     "ic_system_update.png": {
@@ -270,7 +270,7 @@
         "ic_updater_settings.png"
       ],
       "extraPaths": [
-        "com.hihonor.android.hwouc/res/drawable/"
+        "com.huawei.android.hwouc/res/drawable/"
       ]
     },
     "ic_settings_system_update.png": {
@@ -286,7 +286,7 @@
         "ic_updater_settings.png"
       ],
       "extraPaths": [
-        "com.hihonor.android.hwouc/res/drawable/"
+        "com.huawei.android.hwouc/res/drawable/"
       ]
     },
     "ic_settings_privacy.png": {
@@ -299,10 +299,10 @@
         "ic_privacy_settings.png"
       ],
       "extraPaths": [
-        "com.hihonor.systemmanager/res/drawable/",
-        "com.hihonor.systemmanager/res/drawable-night/",
-        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
-        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+        "com.huawei.systemmanager/res/drawable/",
+        "com.huawei.systemmanager/res/drawable-night/",
+        "com.huawei.systemmanager/res/drawable-night-xxhdpi/",
+        "com.huawei.systemmanager/res/drawable-xxhdpi/"
       ]
     },
     "ic_settings_security.png": {
@@ -315,10 +315,10 @@
         "ic_unlock_set_settings.png"
       ],
       "extraPaths": [
-        "com.hihonor.systemmanager/res/drawable/",
-        "com.hihonor.systemmanager/res/drawable-night/",
-        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
-        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+        "com.huawei.systemmanager/res/drawable/",
+        "com.huawei.systemmanager/res/drawable-night/",
+        "com.huawei.systemmanager/res/drawable-night-xxhdpi/",
+        "com.huawei.systemmanager/res/drawable-xxhdpi/"
       ]
     },
     "ic_settings_sound.png": {
@@ -329,10 +329,10 @@
         "ic_settings_sound.png"
       ],
       "extraPaths": [
-        "com.hihonor.systemmanager/res/drawable/",
-        "com.hihonor.systemmanager/res/drawable-night/",
-        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
-        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+        "com.huawei.systemmanager/res/drawable/",
+        "com.huawei.systemmanager/res/drawable-night/",
+        "com.huawei.systemmanager/res/drawable-night-xxhdpi/",
+        "com.huawei.systemmanager/res/drawable-xxhdpi/"
       ]
     },
     "ic_settings_storage.png": {
@@ -344,10 +344,10 @@
         "ic_storage_settings.png"
       ],
       "extraPaths": [
-        "com.hihonor.systemmanager/res/drawable/",
-        "com.hihonor.systemmanager/res/drawable-night/",
-        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
-        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+        "com.huawei.systemmanager/res/drawable/",
+        "com.huawei.systemmanager/res/drawable-night/",
+        "com.huawei.systemmanager/res/drawable-night-xxhdpi/",
+        "com.huawei.systemmanager/res/drawable-xxhdpi/"
       ]
     },
     "ic_privacy_protection.png": {
@@ -357,10 +357,10 @@
         "ic_settings_safety_emergency.png"
       ],
       "extraPaths": [
-        "com.hihonor.systemmanager/res/drawable/",
-        "com.hihonor.systemmanager/res/drawable-night/",
-        "com.hihonor.systemmanager/res/drawable-night-xxhdpi/",
-        "com.hihonor.systemmanager/res/drawable-xxhdpi/"
+        "com.huawei.systemmanager/res/drawable/",
+        "com.huawei.systemmanager/res/drawable-night/",
+        "com.huawei.systemmanager/res/drawable-night-xxhdpi/",
+        "com.huawei.systemmanager/res/drawable-xxhdpi/"
       ]
     },
     "ic_more_applications_settings.png": {
@@ -380,7 +380,7 @@
         "honor_wallet_shape_app_logo.png"
       ],
       "extraPaths": [
-        "com.hihonor.wallet/res/drawable"
+        "com.huawei.wallet/res/drawable"
       ]
     },
     "ic_assistant.png": {
@@ -398,16 +398,16 @@
         "ai_button_icon.png"
       ],
       "extraPaths": [
-        "com.hihonor.vassistant/res/drawable/",
-        "com.hihonor.hiassistantoversea/res/drawable-xxhdpi/",
-        "com.hihonor.assistant/res/drawable-hdpi/",
-        "com.hihonor.hiassistant/res/drawable-xxhdpi/",
-        "com.hihonor.assistant/res/drawable-xxhdpi/",
-        "com.hihonor.assistant/res/drawable-night-xxhdpi/",
-        "com.hihonor.assistant/res/drawable/",
-        "com.hihonor.assistant/res/drawable-night/",
-        "com.hihonor.aipluginengine/res/drawable-night/",
-        "com.hihonor.aipluginengine/res/drawable/"
+        "com.huawei.vassistant/res/drawable/",
+        "com.huawei.hiassistantoversea/res/drawable-xxhdpi/",
+        "com.huawei.assistant/res/drawable-hdpi/",
+        "com.huawei.hiassistant/res/drawable-xxhdpi/",
+        "com.huawei.assistant/res/drawable-xxhdpi/",
+        "com.huawei.assistant/res/drawable-night-xxhdpi/",
+        "com.huawei.assistant/res/drawable/",
+        "com.huawei.assistant/res/drawable-night/",
+        "com.huawei.aipluginengine/res/drawable-night/",
+        "com.huawei.aipluginengine/res/drawable/"
       ]
     }
   }
