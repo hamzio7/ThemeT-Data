@@ -125,7 +125,6 @@
       "files": [
         "ic_about_digital_balance.png",
         "ic_app_timer.png",
-        "ic_settings_modes.png",
         "ic_google_wellbeing.png",
         "ic_settings_digital_balance.png",
         "ic_settings_digitaled_balance.png"
@@ -136,6 +135,22 @@
         "com.huawei.parentcontrol/res/drawable-xxhdpi/",
         "com.huawei.parentcontrol/res/drawable-night-xxhdpi/"
       ]
+    },
+    "ic_modes.png": {
+      "name": "Scene mode",
+      "color": 2,
+      "files": [
+        "ic_settings_modes.png"
+      ],
+      "extraPaths": []
+    },
+    "ic_parent.png": {
+      "name": "Scene mode",
+      "color": 2,
+      "files": [
+        "guard_family_filled.png"
+      ],
+      "extraPaths": []
     },
     "ic_settings_battery.png": {
       "name": "Battery",
@@ -294,7 +309,6 @@
       "name": "Security & privacy",
       "color": 4,
       "files": [
-        "guard_family_filled.png",
         "ic_settings_privacy.png",
         "ic_privacy_protection.png",
         "ic_privacy_settings.png"
