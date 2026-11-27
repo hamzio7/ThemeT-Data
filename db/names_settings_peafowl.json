@@ -97,6 +97,7 @@
       ],
       "extraPaths": [
         "com.hihonor.vassistant/res/drawable/",
+        "com.hihonor.assistant/res/drawable-hdpi/",
         "com.hihonor.hiassistantoversea/res/drawable-xxhdpi/",
         "com.hihonor.hiassistant/res/drawable-xxhdpi/",
         "com.hihonor.assistant/res/drawable-xxhdpi/",
@@ -139,8 +140,8 @@
       "name": "Battery",
       "color": 2,
       "files": [
-        "ic_settings_battery.png",
         "ic_battery_settings.png",
+        "ic_settings_battery.png",
         "ic_settings_battery_manager.png"
       ],
       "extraPaths": [
@@ -221,6 +222,7 @@
       "name": "Google",
       "color": 1,
       "files": [
+        "ic_item_google.png",
         "ic_settings_google.png",
         "ic_google_settings.png"
       ],
@@ -398,6 +400,7 @@
       "extraPaths": [
         "com.hihonor.vassistant/res/drawable/",
         "com.hihonor.hiassistantoversea/res/drawable-xxhdpi/",
+        "com.hihonor.assistant/res/drawable-hdpi/",
         "com.hihonor.hiassistant/res/drawable-xxhdpi/",
         "com.hihonor.assistant/res/drawable-xxhdpi/",
         "com.hihonor.assistant/res/drawable-night-xxhdpi/",
