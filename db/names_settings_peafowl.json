@@ -400,7 +400,8 @@
       "name": "Honor Wallet",
       "color": 1,
       "files": [
-        "honor_wallet_shape_app_logo.png"
+        "honor_wallet_shape_app_logo.png",
+        "honor_wallet_setting_app_logo.png"
       ],
       "extraPaths": [
         "com.huawei.wallet/res/drawable"
