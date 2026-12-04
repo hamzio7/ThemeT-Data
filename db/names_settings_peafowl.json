@@ -16,7 +16,7 @@
       "extraPaths": []
     },
     "com_android_thememanager.png": {
-      "name": "Home % Styles",
+      "name": "Home screen & styles",
       "color": 1,
       "files": [
         "wallpaper_settings.png"
@@ -51,14 +51,13 @@
       ]
     },
     "ic_settings_device.png": {
-      "name": "HONOR Connect",
+      "name": "More Connections",
       "color": 1,
       "files": [
         "ic_settings_device.png",
         "ic_super_device.png"
       ],
-      "extraPaths": [
-      ]
+      "extraPaths": []
     },
     "ic_launcher_collaboration.png": {
       "name": "HONOR Connect",
@@ -153,7 +152,7 @@
       "extraPaths": []
     },
     "ic_parent.png": {
-      "name": "Scene mode",
+      "name": "Parental Control",
       "color": 2,
       "files": [
         "guard_family_filled.png"
@@ -176,7 +175,7 @@
       ]
     },
     "ic_homepage_home_unlock.png": {
-      "name": "Home screen & style",
+      "name": "Home screen & Wallpapers",
       "color": 2,
       "files": [
         "ic_homepage_home_unlock.png",
